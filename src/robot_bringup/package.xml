@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>robot_bringup</name>
+  <version>0.1.0</version>
+  <description>Launch para arrancar todo el robot</description>
+
+  <maintainer email="tu_email@example.com">tu_nombre</maintainer>
+  <license>MIT</license>
+
+  <!-- ROS 2: build con ament_cmake -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+
+  <exec_depend>robot_sensors</exec_depend>
+  <exec_depend>robot_control</exec_depend>
+  <exec_depend>robot_vision</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
